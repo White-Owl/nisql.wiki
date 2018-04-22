@@ -1,5 +1,5 @@
 <ul>
-<li> [Overview](../wiki/)[Overview](../wiki/)
+<li> <a href="../wiki/">Overview</a>
 <li> [Command line parameters](../wiki/Command-line-parameters)
 <ul><li> [Connection](../wiki/Connection-string)
     <li> [Query](../wiki/Query)
