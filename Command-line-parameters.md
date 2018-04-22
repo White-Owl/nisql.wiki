@@ -4,8 +4,8 @@ The NISQL expects three necessary parameters and two optional ones.
 
 The necessary parameters are:
 * [connection](../wiki/Connection-string) - A connection string in ODBC format
-* query - A name of the SQL script, a direct select statement, or just a name of a database object (table or view).
-* output - A name of the file into which the data should be written. The extension of the output file defines the format of the dump.
+* [query](../wiki/Query) - A name of the SQL script, a direct select statement, or just a name of a database object (table or view).
+* [output](../wiki/Output-file) - A name of the file into which the data should be written. The extension of the output file defines the format of the dump.
 
 Optional parameters are:
 -v - Enable verbose messages (by default off)
