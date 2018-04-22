@@ -10,7 +10,9 @@ Will produce two expected files _students.txt_ and _professors.txt_ (with the da
 
 The width of the columns in the file would be the same as column width returned by RDBMS. Please note, that many RDBMS (like MS SQL Server for example), define the computed fields as varchar(255) and the resulting column in the .txt would be 255 characters. You would have to use something like `convert(varchar(10), f1+f2)` if you want to limit the size of the computed field.
 
-Example:<br>
+If width of the column is less than length of the column name, then length of the column name is used.
+
+Example, assuming we have a table student with columns _sname varchar(30)_ and _age numeric(2)_:<br>
 `nisql "DSN=MyDB" "select sname as Name, age as Age from student" out1.txt -v -f"hdr=on"`<br>
 Can produce an out1.txt with a contents:
 <pre> Name                           Age
