@@ -1,9 +1,9 @@
 <ul>
 <li> <a href="../wiki/">Overview</a>
-<li> [Command line parameters](../wiki/Command-line-parameters)
-<ul><li> [Connection](../wiki/Connection-string)
-    <li> [Query](../wiki/Query)
-    <li> [Output file](../wiki/Output-file)
+<li> <a href="../wiki/Command-line-parameters">Command line parameters</a>
+<ul><li> <a href="../wiki/Connection-string">Connection</a>
+    <li> <a href="../wiki/Query">Query</a>
+    <li> <a href="../wiki/Output-file">Output file</a>
 </ul>
 <li> Formating options
 <ul><li>TXT formating
