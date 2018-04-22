@@ -1,9 +1,9 @@
 <ul>
-<li> Overview
-<li> Command line parameters
-<ul><li> Connection
-    <li> Query
-    <li> Output file
+<li> [Overview](../wiki/nisql)
+<li> [Command line parameters](../wiki/Command-line-parameters)
+<ul><li> [Connection](../wiki/Connection-string)
+    <li> [Query](../wiki/Query)
+    <li> [Output file](../wiki/Output-file)
 </ul>
 <li> Formating options
 <ul><li>TXT formating
