@@ -15,14 +15,14 @@ If the _query_ passed to NISQL does not end with ".sql" and it is not recognized
 
 
 Examples:
-* nisql DSN=MyDSN huge-script.sql out.csv<br>
+* `nisql DSN=MyDSN huge-script.sql out.csv`<br>
 _huge-script.sql_ here is a name of the file located in the current directory.
-* nisql DSN=MyDSN mydb.Customers out.csv<br>
+* `nisql DSN=MyDSN mydb.Customers out.csv`<br>
 _mydb.Customers_ is a name of a table in a schema mydb (assuming we are working with MySQL), and the actual query would be:<br>
  `select * from mydb.Customers`
-* nisql DSN=MyDSN mydb.dbo.get_customers out.csv<br>
+* `nisql DSN=MyDSN mydb.dbo.get_customers out.csv`<br>
 _mydb.dbo.get_customers_ is a name of the stored procedure (in MS SQL Server standard), and the actual query would be: <br>
 `execute mydb.dbo.Customers`<br>
 Please note, that NISQL will automatically skip non-rows resultsets and you do not have to use Transact SQL command `set nocount on`
-* nisql DSN=MyDSN "select Name, Age from Students" out.csv<br>
+* `nisql DSN=MyDSN "select Name, Age from Students" out.csv`<br>
 A direct SQL query, which would select two columns by name from a table (or view) Students
