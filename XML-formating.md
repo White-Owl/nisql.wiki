@@ -25,7 +25,7 @@ Can produce an out.xml with a contents:
 &lt;/root>
 </pre>
 
-By defining ROOT and ROWS keys 
+By defining ROOT and ROWS keys<br>
 `nisql "DSN=MyDB" "select sname as Name, age as Age from student" out.xml -f"root=students;rows=studnet`<br>
 We can get:
 <pre>&lt;students>
@@ -37,7 +37,7 @@ We can get:
 &lt;/students>
 </pre>
 
-And if we add TAGS key:
+And if we add TAGS key:<br>
 `nisql "DSN=MyDB" "select sname as Name, age as Age from student" out.xml -f"root=students;rows=studnet;tags=on`<br>
 We can get:
 <pre>&lt;students>
