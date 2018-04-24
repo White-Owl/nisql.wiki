@@ -5,7 +5,7 @@ Recognized formating options are:
 
 * SETS - comma separated list of additional output files. The first resultset goes into the [output](../wiki/Output_file), the second resultset into the first file mentioned in the SETS, the third file into second file in the SETS, etc.<br>
 If SETS has more names when actual resultsets returned - extra would be ignored.<br>
-If SETS has fewer names when for each unexpected resultset the name would be constructed in the format output-#.txt. Where "output" is a name of the primary output file. For example:<br>
+If SETS has fewer names when for each unexpected resultset the name would be constructed in the format output_#.csv. Where "output" is a name of the primary output file. For example:<br>
 `nisq DSN=MyDB "select * from Students;select * from Professors; select * from Classes" students.csv -f"Sets=professors.csv"`<br>
 Will produce two expected files _students.csv_ and _professors.csv_ (with the data from the first and second resultsets). And the third resultest will go into file _students_2.csv_.
 
