@@ -14,8 +14,8 @@ Will produce two expected files _students.csv_ and _professors.csv_ (with the da
 * QUOTE - boolean option, should we put text fields in double-quote always or not (default no). By CSV standards, the field is quoted if the text contains the delimiter inside, but otherwise the text is printed into the file as is. This option will force all text fields to be quoted always.
 
 Example, assuming we have a table student with columns _sname varchar(30)_ and _age numeric(2)_:<br>
-`nisql "DSN=MyDB" "select sname as Name, age as Age from student" out1.csv -v -f"hdr=on;delim=|"`<br>
-Can produce an out1.txt with a contents:
+`nisql "DSN=MyDB" "select sname as Name, age as Age from student" out1.csv -f"hdr=on;delim=|"`<br>
+Can produce an out1.csv with a contents:
 <pre> Name|Age
  Maria White|21
  Charles Harris|22
