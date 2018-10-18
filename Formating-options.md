@@ -7,4 +7,4 @@ For example, next two command will produce same result:<br>
 
 But if you define `-f "ROWS=sTuDeNt"` you will get xml with tags "sTuDeNt".
 
-Different output formats, recognize different set of formatting options. 
+Different output formats, recognize different set of formatting options. The option which is for wrong output format (or with any unknown key) would be ignored.
