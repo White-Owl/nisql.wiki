@@ -3,12 +3,12 @@ Dump the resultset into a XML file.
 Recognized formating options are:
 * STREAM - boolean option which defines should we write the whole file as one string, or should we format the XML to be read by humans? By default - no.
 
-* TAGS - boolean. Should each column be an element inside the record element or no? By default no and each record would be written as _<row col1="value" col2="value2"/>_
+* TAGS - boolean. Should each column be an element inside the record element or no? By default no and each record would be written as &lt;row col1="value" col2="value2"/&gt;
 
 * ROOT - name of the root element for the entire XML. By default: "root"
 
 * SETS - comma separated list of elements directly under the root. If SETS has fewer names then actual number of resultsets, when for each unexpected resultset the name would be constructed in the format "section-#".<br>
-If the SETS key is omitted, then NISQL would expect just one resultset and all rows from it would be nested directly under root. The extra resulstes would become _<section-#>_ elements under the root.
+If the SETS key is omitted, then NISQL would expect just one resultset and all rows from it would be nested directly under root. The extra resulstes would become &lt;section-#&gt; elements under the root.
 
 * ROWS - comma separated list of names for records. Each name on the list correspond to the name of set in SETS. If omitted (or ROWS has fewer names than SETS), then rows for undefined set would have name "row".
 
