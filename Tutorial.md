@@ -23,7 +23,7 @@ But the main feature of the _**nisql**_ is an ability to handle multiple results
 `nisql DSN=MyDB script-with-three-outputs.sql out.xml -f"ROOT=report;SETS=rawdata,firstAggregate,secondAggregate"`<br>
 And that would create an XML file like:
 <pre>
-&lt;reports>
+&lt;report>
     &lt;rawdata>
         &lt;row col1="some" col2="data" col3="1"/>
         &lt;row col1="some" col2="data" col3="2"/>
@@ -36,7 +36,7 @@ And that would create an XML file like:
         &lt;row group1="different group key 1" total="890"/>
         &lt;row group2="different group key 2" total="573"/>
     &lt;/secondAggregate>
-&lt;/reports></pre>
+&lt;/report></pre>
 
 But what if you do not know how many resultsets the SQL script will produce? Maybe it is written by someone else? But you still want to dump all those resultsets into CSV files (with column names). Nothing can be easier:<br>
 `nisql DSN=MyDB mystery-script.sql out.csv -f"HDR=yes"`<br>
