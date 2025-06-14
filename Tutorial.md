@@ -16,10 +16,10 @@ The same can be done for XML and JSON formats. Just give a proper extension for 
 
 But what if you want to extract an arbitrary SQL query, instead of the table? Nothing can be simpler:<br>
 `nisql DSN=MyDB "select a.f1, b.f2 from TableA a, TableB b where a.pk=b.fk" out.csv`<br>
-The only limit is how long the command line you OS and shell can handle. But if you want a really long SQL query with multiple joins, aliases for column names, temporary tables or even built-in DDL - just put all your code into .sql file and run:<br>
+The only limit is how long the command line your OS and shell can handle. But if you want a really long SQL query with multiple joins, aliases for column names, temporary tables or even built-in DDL - just put all your code into _**.sql**_ file and run:<br>
 `nisql DSN=MyDB very-complicated-script.sql out.csv`
 
-But the main feature of the _**nisql**_ is an ability to handle multiple resultsets at once. For example, you have a task: create a list of customers which a such-and-such, then do aggregation on that list this way, and that way. So essentially you want three reports at once, and you want them all in XML format:<br>
+But the main feature of the _**nisql**_ is an ability to handle multiple resultsets at once. For example, you have a task: create a list of customers which are such-and-such, then do aggregation on that list this way, and that way. So essentially you want three reports at once, and you want them all in XML format:<br>
 `nisql DSN=MyDB script-with-three-outputs.sql out.xml -f"ROOT=report;SETS=rawdata,firstAggregate,secondAggregate"`<br>
 And that would create an XML file like:
 <pre>
@@ -43,4 +43,4 @@ But what if you do not know how many resultsets the SQL script will produce? May
 This will create out.csv with the first resultset, out-1.csv with the second resultset, out-2.csv with a third one and it will create as many .csv files as necessary.<br>
 And the formatting option _HDR_ will tell _**nisql**_ that you want the first row of each file to contain column names from the corresponding resultset.
 
-Each output format (TXT, CSV, XML, and JSON) have many variants of how they can be written and for each such variant, the _**nisql**_ has an option. Just supply the one you need with a _**-f**_ key and you would have your files in no time, of course if the SQL script is written correctly. If not - the RDBMS you are using will complain with a standard ODBC error codes and messages.
+Each output format (TXT, CSV, XML, and JSON) have many variants of how they can be written and for each such variant, the _**nisql**_ has options. Just supply the one you need with a _**-f**_ key and you would have your files in no time, of course if the SQL script is written correctly. If not - the RDBMS you are using will complain with a standard ODBC error codes and messages.
